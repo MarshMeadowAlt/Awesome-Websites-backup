@@ -2,6 +2,10 @@
 
 ---
 
+> **Backup/clone of [MarshMeadow/Awesome-Websites](https://github.com/MarshMeadow/Awesome-Websites)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Awesome-Websites
 
 Useful websites for students, developers, creators, downloads, tools, converters, and archives.
